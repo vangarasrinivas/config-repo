@@ -5,7 +5,7 @@ global:
 server: 
   port: 8085
 
-message: Hello from dev!
+message: Hello from prod!
 
 spring:
   datasource: 
