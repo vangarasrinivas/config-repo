@@ -1,15 +1,15 @@
-
-global: 
+global:
   message: welcome to global Microservices Environment
+
 logging:
   level:
     root: INFO
+
 management:
   endpoints:
     web:
       exposure:
-        inlucde : health, info, refresh
-endpoint:'
-  health:
-    show details: always;
-                                                                                    
+        include: health, info, refresh
+  endpoint:
+    health:
+      show-details: always
