@@ -3,8 +3,14 @@ spring:
     name: order-service
   datasource:
     url: jdbc:h2:mem:order_master
-    driverClassname: org.h2.Driver
+    driver-class-name: org.h2.Driver
   jpa:
     hibernate:
       ddl-auto: none
     show-sql: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,refresh,circuitbreakers
