@@ -1,20 +1,18 @@
-
 global:
-  message: welcome to order  service dev environment
+  message: welcome to order service dev environment
 
-server: 
+server:
   port: 8084
 
 message: Hello from dev!
 
 spring:
-  datasource: 
-    url:  jdbc:h2:mem:order_master
+  datasource:
+    url: jdbc:h2:mem:order_master
+    driver-class-name: org.h2.Driver
     username: root
     password:
-
   jpa:
     hibernate:
       ddl-auto: update
     show-sql: true
-    
